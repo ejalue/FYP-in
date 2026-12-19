@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D5E4FF"/><stop offset="1" stop-color="#F5E6FF"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-opacity=".16"/></filter></defs>
+  <rect width="640" height="640" rx="44" fill="url(#b)"/><circle cx="510" cy="116" r="90" fill="#fff" opacity=".55"/>
+  <g filter="url(#s)"><path d="M210 180 280 138h80l70 42 70 126-82 38-30-62v236H252V282l-30 62-82-38z" fill="#2F67D8"/><path d="M280 138c8 38 72 38 80 0" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/><path d="M252 390h136" stroke="#fff" stroke-width="12" opacity=".35"/></g>
+  <rect x="62" y="58" width="226" height="52" rx="26" fill="#fff" opacity=".92"/><text x="175" y="92" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#243A62">Katalog fashion</text>
+  <text x="320" y="586" text-anchor="middle" font-family="Arial" font-size="30" font-weight="800" fill="#243A62">Visual konsisten, merek lebih kuat</text>
+</svg>

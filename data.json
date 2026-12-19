@@ -1,0 +1,88 @@
+{
+  "services": [
+    {
+      "id": "strategy",
+      "icon": "🎯",
+      "name": "Content Strategy",
+      "description": "Rencana konten, riset tren, dan jadwal publikasi yang sesuai dengan tujuan usaha.",
+      "features": ["Rencana konten satu bulan", "Riset konten dan tren", "Konsultasi strategi"]
+    },
+    {
+      "id": "production",
+      "icon": "📸",
+      "name": "Produksi Foto dan Video",
+      "description": "Foto produk, katalog, Reels, dan TikTok yang menarik serta konsisten.",
+      "features": ["Foto produk dan katalog", "Video pendek Reels/TikTok", "Penyuntingan visual"]
+    },
+    {
+      "id": "social",
+      "icon": "📅",
+      "name": "Social Media Management",
+      "description": "Penjadwalan dan publikasi konten pada satu sampai tiga media sosial.",
+      "features": ["Penjadwalan konten", "Laporan performa", "Template desain"]
+    },
+    {
+      "id": "insight",
+      "icon": "💬",
+      "name": "Customer Insight",
+      "description": "Rangkuman pertanyaan, keluhan, dan kebutuhan pelanggan dari komentar serta percakapan.",
+      "features": ["Analisis komentar dan chat", "Rangkuman kebutuhan", "Rekomendasi perbaikan"]
+    }
+  ],
+  "packages": [
+    {
+      "id": "mulai",
+      "name": "Mulai",
+      "icon": "🌱",
+      "tag": "Pemula",
+      "description": "Untuk usaha yang baru mulai aktif di media sosial.",
+      "price": 600000,
+      "revision": 1,
+      "platforms": [1],
+      "services": ["production", "social"],
+      "slots": 8,
+      "features": ["4–6 foto per bulan", "Konten media sosial atau katalog produk", "Penyuntingan foto yang konsisten", "1 kali revisi", "1 media sosial", "Akses template desain", "Respons 1–2 hari kerja"]
+    },
+    {
+      "id": "rutin",
+      "name": "Rutin",
+      "icon": "📅",
+      "tag": "Konsisten",
+      "description": "Untuk usaha yang ingin mengelola konten secara aktif dan konsisten.",
+      "price": 1500000,
+      "revision": 2,
+      "platforms": [2],
+      "services": ["production", "social", "strategy"],
+      "slots": 2,
+      "features": ["Seluruh fasilitas Paket Mulai", "8–10 foto dan video per bulan", "Video pendek Reels/TikTok", "2 kali revisi", "2 media sosial", "Penjadwalan publikasi", "Konsultasi strategi 1 kali per bulan"]
+    },
+    {
+      "id": "gaspol",
+      "name": "Gaspol",
+      "icon": "🚀",
+      "tag": "Pertumbuhan",
+      "description": "Untuk usaha yang ingin mempercepat pertumbuhan pemasaran digital.",
+      "price": 3000000,
+      "revision": 3,
+      "platforms": [2, 3],
+      "services": ["production", "social", "strategy"],
+      "slots": 5,
+      "popular": true,
+      "features": ["Seluruh fasilitas Paket Rutin", "12–15 foto dan video per bulan", "Video dengan efek visual", "3 kali revisi", "2–3 media sosial", "Rencana konten satu bulan", "Riset konten dan tren", "Laporan performa bulanan", "Konsultasi 2 kali per bulan"]
+    },
+    {
+      "id": "dengar",
+      "name": "Dengar Pelanggan",
+      "icon": "💬",
+      "tag": "Customer Insight",
+      "description": "Untuk usaha yang ingin memahami kebutuhan dan keluhan pelanggan.",
+      "price": 5000000,
+      "revision": 3,
+      "platforms": [2, 3],
+      "services": ["production", "social", "strategy", "insight"],
+      "slots": 2,
+      "insight": true,
+      "features": ["Seluruh fasilitas Paket Gaspol", "Analisis komentar dan chat pelanggan", "Rangkuman kebutuhan pelanggan", "Identifikasi pertanyaan dan keluhan", "Rekomendasi yang dapat diterapkan", "Laporan customer insight", "Konsultasi 2 kali per bulan", "Prioritas kebutuhan mendesak"]
+    }
+  ]
+}
